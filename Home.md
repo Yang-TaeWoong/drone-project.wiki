@@ -1,10 +1,21 @@
-# 드론 프로젝트
-
-1. 관련 서류
+# 드론 제작 대회
 
 
-2. 참고자료
-> 드론 강좌 1 url : https://kdaa.tistory.com/20  
-> 드론 강좌 2 url : https://hyongdoc.tistory.com/31?category=619717  
- 
-> pid 제어 오픈 소스 :   
+1. 역할 분담  
+
+
+
+
+2. 참고 서류  
+
+
+
+
+3. 참고할 자료 링크  
+
+
+> 드론 제작기 : https://hyongdoc.tistory.com/31?category=619717
+               https://kdaa.tistory.com/20  
+
+> pid : https://kocoafab.cc/make/view/419  
+        
