@@ -23,5 +23,8 @@
 
 6. 개발 환경   
 > ubuntu 18.04 + gazebo 9 + ros melodic  
-> goorm ide -> arduino
+> goorm ide -> arduino  
 > gazebo -> https://rds.theconstructsim.com/#
+  
+  
+7. 필요 서류
