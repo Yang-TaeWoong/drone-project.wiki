@@ -14,9 +14,13 @@
 > 드론 제작기 : https://hyongdoc.tistory.com/31?category=619717
                https://kdaa.tistory.com/20  
 
-> pid : https://kocoafab.cc/make/view/419  
-        
+> pid : https://kocoafab.cc/make/view/419    
+> gazebo : http://gazebosim.org/tutorials?tut=model_editor  
 
 5. open source git  
 > servo motor open source  : https://github.com/arduino-libraries/Servo  
 > pid control open source : https://playground.arduino.cc/Code/PIDLibrary/
+
+6. 개발 환경   
+> ubuntu 18.04 + gazebo 9 + ros melodic
+> goorm ide -> ubuntu 14.04 + ros indigo  
