@@ -10,7 +10,7 @@
 
 3. 참고할 자료 링크  
 
-
+> 드론 기본 원리 : https://www.enjoydrone.com/bbs/board.php?bo_table=guide&wr_id=26  
 > 드론 제작기 : https://hyongdoc.tistory.com/31?category=619717
                https://kdaa.tistory.com/20  
 
