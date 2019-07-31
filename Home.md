@@ -18,6 +18,7 @@
 > pid : https://kocoafab.cc/make/view/419    
 > gazebo : http://gazebosim.org/tutorials?tut=model_editor  
 > auto leveling : https://forum.arduino.cc/index.php?topic=500188.0  
+> motor vibration control : https://www.youtube.com/watch?v=_yLRGF5_4XU&feature=youtu.be  
   
   
 5. open source git  
