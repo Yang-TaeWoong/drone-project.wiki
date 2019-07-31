@@ -19,7 +19,7 @@
 > gazebo : http://gazebosim.org/tutorials?tut=model_editor  
 > auto leveling : https://forum.arduino.cc/index.php?topic=500188.0  
 > motor vibration control : https://www.youtube.com/watch?v=_yLRGF5_4XU&feature=youtu.be  
-  
+> https://m.blog.naver.com/scw0531/221285498257
   
 5. open source git  
 > servo motor open source  : https://github.com/arduino-libraries/Servo  
