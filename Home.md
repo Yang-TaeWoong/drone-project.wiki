@@ -20,7 +20,7 @@
 > auto leveling : https://forum.arduino.cc/index.php?topic=500188.0  
 > motor vibration control : https://www.youtube.com/watch?v=_yLRGF5_4XU&feature=youtu.be  
 > https://m.blog.naver.com/scw0531/221285498257
-  
+> 깃 사용법 : http://www.dreamy.pe.kr/zbxe/CodeClip/95408  
 5. open source git  
 > servo motor open source  : https://github.com/arduino-libraries/Servo  
 > pid control open source : https://playground.arduino.cc/Code/PIDLibrary/
